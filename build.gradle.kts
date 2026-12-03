@@ -40,6 +40,8 @@ subprojects {
         // when running through github workflow, GITHUB_REPOSITORY should contain current repository name
         // you can modify it to use other git hosting services, like gitlab
         setRepo(System.getenv("GITHUB_REPOSITORY") ?: "https://github.com/user/repo")
+
+    status = 1
     }
 
     android {
