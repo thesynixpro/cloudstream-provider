@@ -1,8 +1,9 @@
+
 {
-    "name": "Cloudstream providers repository",
-    "description": "Cloudstream extension Repository",
-    "manifestVersion": 1,
-    "pluginLists": [
-      "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/plugins.json"
-    ]
+  "name": "Cloudstream providers repository",
+  "description": "Cloudstream extension Repository",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/plugins.json"
+  ]
 }
