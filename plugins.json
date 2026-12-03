@@ -1,0 +1,282 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animahd.com&sz=%size%",
+        "jarFileSize": 43015,
+        "fileHash": "sha256-2fac6c046b18aaf8dc2c1fb28e987dcc65dc99483f23036acab23eeecab4977a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 14584,
+        "status": 1,
+        "authors": [
+            "Custom"
+        ],
+        "tvTypes": [
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "AnimaHDProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/AnimaHDProvider.jar",
+        "description": "Hindi and multilingual anime catalogue",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/AnimaHDProvider.cs3",
+        "name": "AnimaHDProvider",
+        "jarHash": "sha256-7fa20111aad868ce662098efe8cd660c47e115693a5e3394a8eb838a06f227b9"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animixstream.com&sz=%size%",
+        "jarFileSize": 43590,
+        "fileHash": "sha256-f92a3d4417835eb137fa0d92f851dc74b4a242c3ceaa5c2b75081da3fdb26f1d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 14600,
+        "status": 3,
+        "authors": [
+            "Custom"
+        ],
+        "tvTypes": [
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "AnimixStreamProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/AnimixStreamProvider.jar",
+        "description": "Anime catalogue and episode pages",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/AnimixStreamProvider.cs3",
+        "name": "AnimixStreamProvider",
+        "jarHash": "sha256-d2a78f36ab79f41ccd1636fc2dd6cd81e6e6111b2be9c974ae2ec77b24a7e352"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=www.dailymotion.com&sz=%size%",
+        "jarFileSize": 55183,
+        "fileHash": "sha256-6f9142d1780526989de481f1d1ce6f251dd0ad58aadb5d34f8f33df0751dd8bd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 13005,
+        "status": 1,
+        "authors": [
+            "Luna712"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 4,
+        "internalName": "DailymotionProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/DailymotionProvider.jar",
+        "description": "Watch content from Dailymotion",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/DailymotionProvider.cs3",
+        "name": "DailymotionProvider",
+        "jarHash": "sha256-8e8e4b7e5fbddbe10210c75ef259921ac6e0ad0a2749b2532d17d59767af2da9"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=anime.hentaicinema.com&sz=%size%",
+        "jarFileSize": 43596,
+        "fileHash": "sha256-4d28d3223472a4973e9f8aad1c5314e7656529924a8dfe9b84774dfd6f282537",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 14618,
+        "status": 1,
+        "authors": [
+            "Custom"
+        ],
+        "tvTypes": [
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "HentaiCinemaProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/HentaiCinemaProvider.jar",
+        "description": "Anime catalogue from HentaiCinema",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/HentaiCinemaProvider.cs3",
+        "name": "HentaiCinemaProvider",
+        "jarHash": "sha256-df4df05e15aaa96cacd7e85677e96715fd9809fa00bea6449cc389c4556f0a92"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hindi-anime.com&sz=%size%",
+        "jarFileSize": 43701,
+        "fileHash": "sha256-100906351556c6111859ac77a111d86c3bdce42315d092a0eef32fc15f9438e7",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 14616,
+        "status": 3,
+        "authors": [
+            "Custom"
+        ],
+        "tvTypes": [
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "HindiAnimeComProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/HindiAnimeComProvider.jar",
+        "description": "Hindi and multilingual anime catalogue",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/HindiAnimeComProvider.cs3",
+        "name": "HindiAnimeComProvider",
+        "jarHash": "sha256-346092955e221ff776935ffd060971cc95a763db2d01dc1b1ca425137d5a8bb1"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=www.hindianime.site&sz=%size%",
+        "jarFileSize": 43365,
+        "fileHash": "sha256-62012686a5c231f0f57ced0c24af71a3db2ea549bb9dbf2aac4e925f80fa8ca5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 14601,
+        "status": 3,
+        "authors": [
+            "Custom"
+        ],
+        "tvTypes": [
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "HindiAnimeProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/HindiAnimeProvider.jar",
+        "description": "Hindi anime catalogue",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/HindiAnimeProvider.cs3",
+        "name": "HindiAnimeProvider",
+        "jarHash": "sha256-d8ec6a1ec1a20b7ffb5a9ddf994b489cdc7d01b34f8088f1165b6a7c23190c45"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hindidubanime.com&sz=%size%",
+        "jarFileSize": 43705,
+        "fileHash": "sha256-c225314579a7939a068da0f7733040f5d543a082ea61a776c2524a80ecc86263",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 14614,
+        "status": 3,
+        "authors": [
+            "Custom"
+        ],
+        "tvTypes": [
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "HindiDubAnimeProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/HindiDubAnimeProvider.jar",
+        "description": "Hindi dubbed anime catalogue",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/HindiDubAnimeProvider.cs3",
+        "name": "HindiDubAnimeProvider",
+        "jarHash": "sha256-224ca779a3b1da5f1dc4cc057d08a6956b5a82f30ca6ab7dcbea078aada9e562"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
+        "jarFileSize": 131593,
+        "fileHash": "sha256-ae06ef0e6477d915b5fbca29c3d29566d35ec983e9691f8cf07e4fec33bbadc3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 29517,
+        "status": 1,
+        "authors": [
+            "Luna712"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 1,
+        "internalName": "InternetArchiveProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/InternetArchiveProvider.jar",
+        "description": "Watch content from the Internet Archive at archive.org",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/InternetArchiveProvider.cs3",
+        "name": "InternetArchiveProvider",
+        "jarHash": "sha256-c497cae364c78060c8965a72206f0df7d90c7b9f89646f9006cb9c416f03799c"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=invidious.io&sz=%size%",
+        "jarFileSize": 69069,
+        "fileHash": "sha256-586194b622d879b22f64d079b504f5ec88a4ec30a4437877613899955fac6b7b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 15336,
+        "status": 1,
+        "authors": [
+            "Cloudburst"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 9,
+        "internalName": "InvidiousProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/InvidiousProvider.jar",
+        "description": "Watch content from any invidious instance",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/InvidiousProvider.cs3",
+        "name": "InvidiousProvider",
+        "jarHash": "sha256-b315ef118bab50c03cd62bca2a628c7aed92fe40c147e61a5ed30ff30d81c0d4"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=theogpiratebot.online&sz=%size%",
+        "jarFileSize": 43823,
+        "fileHash": "sha256-fa665465539ca2302a427ffb9733dfa078e0ddf238c6a3bea274d1ed6d3fbe72",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 14605,
+        "status": 1,
+        "authors": [
+            "Custom"
+        ],
+        "tvTypes": [
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "TheOGPirateBotProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/TheOGPirateBotProvider.jar",
+        "description": "Anime discovery and third-party playback catalogue",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/TheOGPirateBotProvider.cs3",
+        "name": "TheOGPirateBotProvider",
+        "jarHash": "sha256-f43aa636a116984c355dc0fe133678447ff885a4bdbb0c39a9f8ad912e3bf5d3"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=twitch.tv&sz=%size%",
+        "jarFileSize": 57332,
+        "fileHash": "sha256-d86a7f2abd48860851c9db765e890bcbae6a52fab81e19eda456dad9c39965ab",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 15216,
+        "status": 1,
+        "authors": [
+            "CranberrySoup"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 2,
+        "internalName": "TwitchProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/TwitchProvider.jar",
+        "description": "Watch livestreams from Twitch",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/TwitchProvider.cs3",
+        "name": "TwitchProvider",
+        "jarHash": "sha256-a2abefe82b785407cc6a06c4e87f3f46f15c82651e694325ccbb21596c17ad71"
+    },
+    {
+        "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/3840px-YouTube_full-color_icon_%282017%29.svg.png",
+        "jarFileSize": 46823,
+        "fileHash": "sha256-e94412095eabc720bb414e367015c9ea9ae1cd255ca14e9a4b9f57e4c333eddd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/thesynixpro/cloudstream-provider",
+        "fileSize": 13157,
+        "status": 1,
+        "authors": [
+            "KaifTaufiq"
+        ],
+        "tvTypes": [
+            "Other",
+            "Live",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "YoutubeProvider",
+        "jarUrl": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/YoutubeProvider.jar",
+        "description": "Watch Youtube in Cloudstream",
+        "url": "https://raw.githubusercontent.com/thesynixpro/cloudstream-provider/builds/YoutubeProvider.cs3",
+        "name": "YoutubeProvider",
+        "jarHash": "sha256-d74f806b81869c3909d3c7cedc87045b7157f01eb1164c813bcaadee1a24ae2c"
+    }
+]
